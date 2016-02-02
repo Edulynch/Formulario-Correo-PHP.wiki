@@ -1,4 +1,4 @@
-# Welcome to the Formulario-Correo-PHP wiki!
+# Bienvenidos a **Formulario-Correo-PHP** wiki!
 
 ## Demo: [http://basicmail.herokuapp.com/](http://basicmail.herokuapp.com/)
 
@@ -10,6 +10,6 @@
 
 ## Como usar:
 1.- Modifica los siguientes valores por los tuyos 
-`$enviar_a = 'correo@tucorreo.com';`
-`$asunto = 'Correo enviado desde miPagina.com';`
+### $enviar_a = 'correo@tucorreo.com';
+### $asunto = 'Correo enviado desde miPagina.com';
 2.- subirlos a un hosting que acepte el envio de correos.
